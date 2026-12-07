@@ -29,13 +29,13 @@ export const portfolioData = {
   },
 
   socialLinks: {
-    github: "https://github.com/yashvant-soni",
-    linkedin: "https://linkedin.com/in/yashvant-soni",
-    leetcode: "https://leetcode.com/yashvant-soni",
+    github: "https://github.com/yashvant143?tab=repositories",
+    linkedin: " https://www.linkedin.com/in/yashvant-soni-03898a299?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    leetcode: " https://leetcode.com/u/Ps8veKLzlJ/",
     hackerrank: "https://hackerrank.com/yashvant-soni",
     youtube: "https://youtube.com/@yashvant-soni",
-    email: "mailto:yashvant.soni.dev@gmail.com",
-    phone: "tel:+919876543210"
+    email: "mailto:soniyashvant999@gmail.com",
+    phone: "tel:+91 9755258577"
   },
 
   about: {
@@ -43,27 +43,27 @@ export const portfolioData = {
     subtitle: "Transforming ideas into polished, high-impact digital experiences.",
     careerObjective: "To secure a challenging position as a Full Stack Software Engineer where I can leverage my MERN stack skills, build scalable microservices, and collaborate with world-class engineering teams.",
     myJourney: [
-      {
-        year: "2023",
-        title: "Started Computer Science Journey",
-        description: "Discovered passion for web engineering and data structures at college."
-      },
-      {
-        year: "2024",
-        title: "Mastered MERN Stack",
-        description: "Built full-stack applications with React, Node.js, Express, and MongoDB."
-      },
-      {
-        year: "2025",
-        title: "Software Engineering Internships",
-        description: "Delivered production features for fast-growing startups and client projects."
-      },
-      {
-        year: "2026 - Present",
-        title: "Senior Staff Engineer & Open Source",
-        description: "Architecting microservices, AI integrations, and high-performance Web apps."
-      }
-    ],
+  {
+    year: "2023",
+    title: "Started B.Tech in Computer Science",
+    description: "Started my B.Tech in Computer Science Engineering and began building a strong foundation in programming and computer science."
+  },
+  {
+    year: "2024",
+    title: "Started MERN Stack Development",
+    description: "Started learning the MERN stack and developed full-stack web applications using React, Node.js, Express.js, and MongoDB."
+  },
+  {
+    year: "2025",
+    title: "Internship at Crystal Tech Private Limited",
+    description: "Joined Crystal Tech Private Limited as an intern and gained practical experience by working on real-world web development projects."
+  },
+  {
+    year: "2026",
+    title: "Deployed Full-Stack Projects",
+    description: "Built and deployed full-stack projects, applying my MERN stack skills to create practical and production-ready web applications."
+  }
+],
     funFacts: [
       { icon: "Code", text: "Solved over 200+ data structure & algorithm problems" },
       { icon: "Coffee", text: "Fueled by espresso and clean code refactoring" },
@@ -75,225 +75,266 @@ export const portfolioData = {
     ]
   },
 
-  skills: {
-    categories: [
-      {
-        id: "frontend",
-        name: "Frontend Development",
-        icon: "Layout",
-        description: "Crafting fast, interactive, and modern user interfaces",
-        items: [
-          { name: "React.js", level: 92, icon: "Code" },
-          { name: "Next.js", level: 85, icon: "Layers" },
-          { name: "JavaScript (ES6+)", level: 95, icon: "FileCode" },
-          { name: "TypeScript", level: 88, icon: "FileText" },
-          { name: "Tailwind CSS", level: 95, icon: "Palette" },
-          { name: "HTML5 / CSS3", level: 98, icon: "Globe" },
-          { name: "Redux Toolkit", level: 88, icon: "Cpu" },
-          { name: "Framer Motion", level: 90, icon: "Zap" }
-        ]
-      },
-      {
-        id: "backend",
-        name: "Backend & APIs",
-        icon: "Server",
-        description: "Building robust, secure, and scalable backend services",
-        items: [
-          { name: "Node.js", level: 90, icon: "Server" },
-          { name: "Express.js", level: 92, icon: "Cpu" },
-          { name: "RESTful APIs", level: 95, icon: "Globe" },
-          { name: "GraphQL", level: 80, icon: "Share2" },
-          { name: "JWT Auth & Security", level: 90, icon: "Shield" },
-          { name: "Microservices", level: 82, icon: "Box" }
-        ]
-      },
-      {
-        id: "database",
-        name: "Database Systems",
-        icon: "Database",
-        description: "Designing optimized schemas and high-throughput queries",
-        items: [
-          { name: "MongoDB", level: 92, icon: "Database" },
-          { name: "Mongoose ORM", level: 90, icon: "HardDrive" },
-          { name: "PostgreSQL", level: 82, icon: "Database" },
-          { name: "Redis Caching", level: 78, icon: "Zap" },
-          { name: "Firebase", level: 85, icon: "Flame" }
-        ]
-      },
-      {
-        id: "languages",
-        name: "Programming Languages",
-        icon: "Terminal",
-        description: "Core languages for logic implementation and algorithms",
-        items: [
-          { name: "JavaScript", level: 95, icon: "FileCode" },
-          { name: "TypeScript", level: 88, icon: "Code2" },
-          { name: "C++", level: 85, icon: "Terminal" },
-          { name: "Python", level: 80, icon: "FileCode2" }
-        ]
-      },
-      {
-        id: "tools",
-        name: "DevOps & Tools",
-        icon: "Wrench",
-        description: "Essential workflow, deployment, and developer tools",
-        items: [
-          { name: "Git & GitHub", level: 94, icon: "GitBranch" },
-          { name: "Docker", level: 80, icon: "Box" },
-          { name: "Vite & Webpack", level: 90, icon: "Zap" },
-          { name: "Postman API", level: 92, icon: "Send" },
-          { name: "Vercel / Netlify", level: 95, icon: "Cloud" },
-          { name: "VS Code", level: 98, icon: "Code" }
-        ]
-      },
-      {
-        id: "soft",
-        name: "Professional & Soft Skills",
-        icon: "Users",
-        description: "Collaboration, problem solving, and effective delivery",
-        items: [
-          { name: "Problem Solving", level: 95, icon: "Brain" },
-          { name: "Team Collaboration", level: 92, icon: "Users" },
-          { name: "Agile / Scrum", level: 88, icon: "CheckCircle" },
-          { name: "Clean Code & Refactoring", level: 95, icon: "Sparkles" },
-          { name: "Technical Communication", level: 90, icon: "MessageSquare" }
-        ]
-      }
-    ]
+ 
+skills: {
+  categories: [
+    {
+      id: "frontend",
+      name: "Frontend Development",
+      icon: "Layout",
+      description: "Building responsive and user-friendly web interfaces",
+      items: [
+        { name: "HTML5", icon: "Code" },
+        { name: "CSS3", icon: "Palette" },
+        { name: "JavaScript (ES6+)", icon: "FileCode" },
+        { name: "React.js", icon: "Layers" },
+        { name: "Tailwind CSS", icon: "Wind" },
+        { name: "Bootstrap", icon: "Globe" }
+      ]
+    },
+
+    {
+      id: "backend",
+      name: "Backend Development",
+      icon: "Server",
+      description: "Developing server-side applications and REST APIs",
+      items: [
+        { name: "Node.js", icon: "Server" },
+        { name: "Express.js", icon: "Cpu" },
+        { name: "REST APIs", icon: "Globe" },
+        { name: "JWT Authentication", icon: "Shield" }
+      ]
+    },
+
+    {
+      id: "database",
+      name: "Database Management",
+      icon: "Database",
+      description: "Working with databases and managing application data",
+      items: [
+        { name: "MongoDB", icon: "Database" },
+        { name: "Mongoose", icon: "HardDrive" },
+        { name: "MySQL", icon: "Database" },
+        { name: "SQL", icon: "Code" }
+      ]
+    },
+
+    {
+      id: "languages",
+      name: "Programming Languages",
+      icon: "Terminal",
+      description: "Programming fundamentals and problem-solving",
+      items: [
+        { name: "Java", icon: "Coffee" },
+        { name: "JavaScript", icon: "FileCode" },
+        { name: "C++", icon: "Terminal" }
+      ]
+    },
+
+    {
+      id: "tools",
+      name: "Tools & Technologies",
+      icon: "Wrench",
+      description: "Development tools, API testing and version control",
+      items: [
+        { name: "Git", icon: "GitBranch" },
+        { name: "GitHub", icon: "Github" },
+        { name: "Postman", icon: "Send" },
+        { name: "VS Code", icon: "Code" },
+        { name: "Vite", icon: "Zap" },
+        { name: "Vercel", icon: "Cloud" },
+        { name: "Netlify", icon: "Cloud" }
+      ]
+    },
+
+    {
+      id: "soft",
+      name: "Professional Skills",
+      icon: "Users",
+      description: "Personal abilities and professional collaboration",
+      items: [
+        { name: "Problem Solving", icon: "Brain" },
+        { name: "Teamwork", icon: "Users" },
+        { name: "Quick Learning", icon: "BookOpen" },
+        { name: "Adaptability", icon: "RefreshCw" },
+        { name: "Client Communication", icon: "MessageSquare" },
+        { name: "Time Management", icon: "Clock" }
+      ]
+    }
+  ]
+},
+
+projects: [
+  {
+    id: "smart-placement-management",
+    title: "Smart Placement Management System",
+    category: "Full Stack",
+    description: "A web-based placement management application that helps students, HR teams, and placement administrators manage job opportunities, applications, interviews, and placement activities.",
+    longDescription: "Developed a full-stack placement management system using the MERN stack. The application provides separate functionalities for students, HR teams, and administrators to manage student profiles, job opportunities, applications, interviews, and placement records.",
+    techStack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "JWT"
+    ],
+    features: [
+      "Student registration and login",
+      "Student profile and resume management",
+      "Job and company management",
+      "Job application tracking",
+      "Interview scheduling and management",
+      "HR and Admin dashboards",
+      "Application status management"
+    ],
+    github: "https://github.com/yashvant143/placement-Management",
+    featured: true
   },
 
-  projects: [
-    {
-      id: "blog-app",
-      title: "MERN Stack Dev Blog Platform",
-      category: "Full Stack",
-      description: "A feature-packed developer blogging application with markdown support, user authentication, tag filtering, comment threads, and bookmarking.",
-      longDescription: "Engineered a production-ready publishing platform built on the MERN stack. Features include JWT authentication with refresh tokens, draft saving, Cloudinary image upload integration, responsive glassmorphic UI, dynamic like system, and full SEO metadata generation.",
-      image: "/assets/project_blog_app_1784779283059.png",
-      techStack: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "JWT"],
-      features: [
-        "JWT Authentication & Role-based authorization",
-        "Rich text & Markdown live preview editor",
-        "Cloudinary CDN image hosting",
-        "Real-time commenting & article bookmarking",
-        "Optimized pagination & instant search filtering"
-      ],
-      github: "https://github.com/yashvant-soni/blog-app",
-      demo: "https://blog-app-demo.vercel.app",
-      featured: true
-    },
-    {
-      id: "ai-resume-analyzer",
-      title: "AI Resume Analyzer & ATS Optimizer",
-      category: "AI / ML",
-      description: "AI-driven application that parses resumes against target job descriptions, producing detailed ATS compatibility scores and actionable keyword tips.",
-      longDescription: "Built an intelligent tool using React, Node.js, and OpenAI API to scan resumes against target roles. Provides comprehensive feedback on formatting, missing keywords, section breakdown, and ATS compliance percentage with automated downloadable reports.",
-      image: "/assets/project_ai_resume_1784779297612.png",
-      techStack: ["React", "Tailwind CSS", "Node.js", "OpenAI API", "PDFParser", "Framer Motion"],
-      features: [
-        "PDF & DOCX file drag-and-drop parsing",
-        "ATS Score computation with visual dials & metrics",
-        "AI keyword gap analysis & missing skill suggestions",
-        "Downloadable tailored resume advice report",
-        "Smooth Framer Motion progress animations"
-      ],
-      github: "https://github.com/yashvant-soni/ai-resume-analyzer",
-      demo: "https://ai-resume-analyzer-demo.vercel.app",
-      featured: true
-    },
-    {
-      id: "smart-crop-advisory",
-      title: "Smart Crop Advisory & AgriTech Portal",
-      category: "Full Stack",
-      description: "Precision agricultural dashboard providing farmers with real-time soil analytics, weather warnings, AI crop recommendation, and market rates.",
-      longDescription: "An AgriTech platform designed to empower agricultural decision-making. Integrates weather forecasting APIs, soil parameter calculators, crop disease diagnostic guides, and regional market crop price tracking dashboards.",
-      image: "/assets/project_smart_crop_1784779313693.png",
-      techStack: ["React", "Express", "Node.js", "MongoDB", "Chart.js", "Weather API"],
-      features: [
-        "Real-time weather radar & microclimate alerts",
-        "Interactive soil health & crop yield prediction graphs",
-        "Multi-language support for regional accessibility",
-        "Direct market price comparison charts",
-        "Light/Dark glassmorphic responsive UI"
-      ],
-      github: "https://github.com/yashvant-soni/smart-crop-advisory",
-      demo: "https://smart-crop-demo.vercel.app",
-      featured: true
-    },
-    {
-      id: "company-portfolio",
-      title: "Next-Gen Corporate & Agency Showcase",
-      category: "Frontend",
-      description: "Ultra-modern agency portfolio featuring interactive 3D cards, smooth parallax scrolling, client testimonials carousel, and lead capture system.",
-      longDescription: "Designed and developed a premium corporate showcase website for digital agencies. Focuses on high conversion, 60fps Framer Motion micro-animations, glassmorphism, responsive grid layouts, and custom contact modal workflows.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
-      techStack: ["React", "Vite", "Tailwind CSS", "Framer Motion", "EmailJS"],
-      features: [
-        "Glassmorphism dark/light design system",
-        "Parallax smooth scroll section animations",
-        "Interactive project filter showcase grid",
-        "EmailJS automated lead capture form",
-        "Lighthouse score of 98+ across performance & SEO"
-      ],
-      github: "https://github.com/yashvant-soni/company-portfolio",
-      demo: "https://agency-showcase-demo.vercel.app",
-      featured: false
-    },
-    {
-      id: "weather-app",
-      title: "Modern Live Weather & Radar Dashboard",
-      category: "Frontend",
-      description: "Clean responsive weather app with geolocation auto-detect, 7-day forecast, air quality indices, and hourly temperature charts.",
-      longDescription: "Built a sleek live weather application leveraging OpenWeatherMap API. Features auto-location detection, dynamic animated weather backgrounds based on weather condition, UV index gauge, wind velocity map, and search history memory.",
-      image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=800&q=80",
-      techStack: ["React", "JavaScript", "Tailwind CSS", "OpenWeather API", "Chart.js"],
-      features: [
-        "Geolocation-based weather detection",
-        "7-day detailed weather forecasting & charts",
-        "Dynamic background changes according to live weather",
-        "Search city with auto-complete suggestions",
-        "Air Quality Index (AQI) & UV index monitors"
-      ],
-      github: "https://github.com/yashvant-soni/weather-app",
-      demo: "https://weather-dashboard-demo.vercel.app",
-      featured: false
-    }
-  ],
+  {
+    id: "smart-rental-management",
+    title: "Smart Rental & Property Management System",
+    category: "Full Stack",
+    description: "A web application designed to manage rental properties, tenants, rental agreements, and property-related documents through a centralized platform.",
+    longDescription: "Developed a full-stack rental and property management application using MongoDB, Express.js, React.js, and Node.js. The system helps manage property information, tenant records, rental agreements, and document uploads. It also includes authentication and cloud-based file storage integration.",
+    techStack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "JWT",
+      "Cloudinary",
+      "Multer"
+    ],
+    features: [
+      "User registration and authentication",
+      "Property listing and management",
+      "Tenant information management",
+      "Rental agreement management",
+      "Document upload functionality",
+      "Cloudinary file storage integration",
+      "Rental and property status tracking"
+    ],
+    github: "YOUR_GITHUB_REPOSITORY_URL",
+    featured: true
+  },
 
-  experience: [
-    {
-      id: "exp-1",
-      role: "Full Stack Developer Intern",
-      company: "TechNova Solutions Pvt Ltd",
-      location: "Remote",
-      period: "Jan 2024 - Jun 2024",
-      type: "Internship",
-      description: "Worked as a core engineer on client web applications, developing scalable REST APIs and responsive React components.",
-      responsibilities: [
-        "Developed and maintained 10+ reusable React component libraries using Tailwind CSS and Redux Toolkit.",
-        "Engineered RESTful endpoints in Express.js with JWT authentication, handling 50k+ monthly active API calls.",
-        "Optimized MongoDB database queries and indexes, reducing backend API response times by 35%.",
-        "Collaborated with UI/UX designers and product managers in an Agile Scrum environment."
-      ],
-      technologies: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Git"]
-    },
-    {
-      id: "exp-2",
-      role: "MERN Stack Web Developer Intern",
-      company: "InnoTech Digital Labs",
-      location: "On-site",
-      period: "Jul 2023 - Dec 2023",
-      type: "Internship",
-      description: "Assisted in building custom admin dashboards and real-time messaging interfaces for enterprise clients.",
-      responsibilities: [
-        "Constructed interactive data visualization dashboards using React, Chart.js, and Framer Motion.",
-        "Implemented real-time notification engine using Socket.io and Node.js event listeners.",
-        "Conduct unit testing and bug fixing, achieving 90%+ code coverage across key utility modules.",
-        "Configured CI/CD pipelines on GitHub Actions and deployed applications to Vercel."
-      ],
-      technologies: ["React", "Node.js", "Socket.io", "Chart.js", "Vercel", "GitHub Actions"]
-    }
+  {
+    id: "resume-analyzer",
+    title: "Resume Analyzer System",
+    category: "Full Stack",
+    description: "A resume analysis application that evaluates resume content and provides ATS-oriented feedback based on job descriptions.",
+    longDescription: "Developed a resume analyzer using React.js, Node.js, Express.js, and MongoDB. The application supports PDF and DOCX resume uploads, extracts relevant information, analyzes skills and experience, and compares resume content with job descriptions to provide matching results and improvement suggestions.",
+    techStack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT"
+    ],
+    features: [
+      "PDF and DOCX resume upload",
+      "Resume parsing and information extraction",
+      "Skills and experience analysis",
+      "Job description keyword matching",
+      "Resume matching score",
+      "ATS-oriented improvement suggestions"
+    ],
+    github: "https://github.com/yashvant143/resume-ai",
+    featured: true
+  },
+
+  {
+    id: "task-manager",
+    title: "Task Manager",
+    category: "Full Stack",
+    description: "A task management application that allows users to create, organize, update, delete, and track their daily tasks.",
+    longDescription: "Developed a full-stack task management application using React.js, Node.js, Express.js, and MongoDB. The application provides user authentication and task management functionality with a responsive interface.",
+    techStack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JavaScript",
+      "JWT"
+    ],
+    features: [
+      "User registration and login",
+      "Create and manage tasks",
+      "Update and delete tasks",
+      "Task status tracking",
+      "MongoDB data storage",
+      "Responsive user interface"
+    ],
+    github: "https://github.com/yashvant143/Task-manager",
+    featured: true
+  },
+
+  {
+    id: "maa-bagalamukhi-temple",
+    title: "Maa Bagalamukhi Temple Website",
+    category: "Frontend & Full Stack",
+    description: "A responsive temple website providing information about Maa Bagalamukhi Temple, its history, services, events, and visitor information.",
+    longDescription: "Designed and developed a temple website using React.js and the MERN stack. The website presents temple information, services, events, gallery content, and contact details through a responsive and user-friendly interface.",
+    techStack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "JavaScript"
+    ],
+    features: [
+      "Temple information and history",
+      "Services and event information",
+      "Image gallery",
+      "Contact information",
+      "Responsive mobile and desktop layout"
+    ],
+    github: "https://github.com/yashvant143/MaaBagalamukhiTemple",
+    featured: false
+  }
+],
+
+experience: [
+ {
+  id: "exp-1",
+  role: "Frontend Developer Intern",
+  company: "Crystal Tech Private Limited",
+  location: "Indore, Madhya Pradesh",
+  period: "2025 (2 Months)",
+  type: "Internship",
+  description: "Completed a 2-month frontend development internship, gaining practical experience in building responsive web interfaces and working with React.js.",
+  responsibilities: [
+    "Worked on developing responsive user interfaces using React.js, HTML, CSS, and JavaScript.",
+    "Created reusable React components to improve code structure and maintainability.",
+    "Implemented responsive designs for different screen sizes.",
+    "Learned to integrate frontend components with REST APIs.",
+    "Used Git and GitHub for basic version control and project management."
   ],
+  technologies: ["React.js", "JavaScript", "HTML5", "CSS3", "Git", "GitHub"]
+},
+{
+  id: "exp-2",
+  role: "Business Development Associate Intern",
+  company: "Oneron Technologies Private Limited",
+  location: "Indore, Madhya Pradesh",
+  period: "2026 – Present",
+  type: "Internship",
+  description: "Currently working as a Business Development Associate Intern, focusing on client interaction, lead generation, and promoting the company's web and application development services.",
+  responsibilities: [
+    "Identifying potential clients and generating business leads.",
+    "Connecting with prospective clients through calls and explaining company services.",
+    "Understanding client requirements and suggesting suitable web and application development solutions.",
+    "Following up with potential clients and maintaining professional relationships.",
+    "Learning sales strategies, client handling, and business development processes."
+  ],
+  technologies: ["Lead Generation", "Client Communication", "Sales", "CRM", "Business Development"]
+},
+],
 
   education: [
     {
@@ -352,29 +393,21 @@ export const portfolioData = {
       credentialId: "UD-REACT-772910",
       credentialUrl: "https://udacity.com/certificate/verify",
       skills: ["React", "Redux", "React Router", "State Management"]
-    },
-    {
-      id: "cert-4",
-      title: "AWS Certified Cloud Practitioner",
-      issuer: "Amazon Web Services (AWS)",
-      issueDate: "2024",
-      credentialId: "AWS-CCP-109283",
-      credentialUrl: "https://aws.amazon.com/verification",
-      skills: ["AWS S3", "EC2", "Cloud Architecture", "Serverless Basics"]
     }
+   
   ],
-
-  resume: {
-    title: "Curriculum Vitae",
-    subtitle: "Detailed overview of my professional experience, technical competencies, and academic background.",
-    fileUrl: "/resume.pdf",
-    highlights: [
-      "2+ Years of hands-on MERN Stack web development experience",
-      "Proficient in building high-performance React.js frontends & Node.js REST APIs",
-      "Strong foundation in Data Structures, Algorithms, & Clean Architecture",
-      "Experience with Git, Docker, CI/CD, and Vercel deployments"
-    ]
-  },
+resume: {
+  title: "Curriculum Vitae",
+  subtitle: "A fresher passionate about software development, with a strong foundation in programming, web technologies, and problem-solving.",
+  fileUrl: "/resume.pdf",
+  highlights: [
+    "Fresher with a strong foundation in Java, JavaScript, and Object-Oriented Programming",
+    "Knowledge of MERN Stack, including React.js, Node.js, Express.js, and MongoDB",
+    "Developed academic and personal projects using modern web technologies",
+    "Understanding of REST APIs, Database Management, Git, and GitHub",
+    "Quick learner with problem-solving skills and a strong willingness to learn new technologies"
+  ]
+},
 
   contact: {
     title: "Get In Touch",
@@ -397,7 +430,7 @@ export const portfolioData = {
   },
 
   seo: {
-    title: "Yashvant Soni | Senior Staff Full Stack MERN Developer",
+    title: "Yashvant Soni |  Full Stack MERN Developer",
     description: "Modern production-ready developer portfolio for Yashvant Soni showcasing React, Node.js, MERN stack skills, projects, and experience.",
     keywords: "Yashvant Soni, Portfolio, React Developer, MERN Stack, Full Stack Developer, Frontend Engineer, Node.js, Web Design",
     author: "Yashvant Soni",
